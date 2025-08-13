@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>404 - Page Not Found</title>
+    <style>
+        body {
+          margin: 0;
+          padding: 0;
+          background: linear-gradient(135deg, #f44336, #e57373);
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          color: #fff;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          text-align: center;
+        }
+
+        h1 {
+          font-size: 120px;
+          margin: 0;
+          animation: bounce 1s ease infinite alternate;
+        }
+
+        @keyframes bounce {
+          0% { transform: translateY(0); }
+          100% { transform: translateY(-10px); }
+        }
+
+        h2 {
+          font-size: 28px;
+          margin: 10px 0;
+        }
+
+        p {
+          font-size: 18px;
+          margin: 5px 0;
+          color: #fce4ec;
+        }
+
+        .btn {
+          margin-top: 20px;
+          padding: 10px 20px;
+          background: #ffffff;
+          color: #d32f2f;
+          border: none;
+          border-radius: 25px;
+          font-weight: bold;
+          font-size: 16px;
+          cursor: pointer;
+          text-decoration: none;
+          transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+          background: #ffe5e5;
+        }
+
+        code {
+          font-family: monospace;
+          color: #ffccbc;
+          background: rgba(255, 255, 255, 0.1);
+          padding: 3px 6px;
+          border-radius: 4px;
+        }
+
+        .timestamp {
+          margin-top: 10px;
+          font-size: 14px;
+          color: #ffebee;
+        }
+    </style>
+</head>
+<body>
+
+<h1>404</h1>
+<h2>Oops! Page Not Found</h2>
+<p>This application has no explicit mapping for <code>/error</code>, so you are seeing this as a fallback.</p>
+<p><strong>Error:</strong> No static resource found at <code>/ravi/ram/10</code>.</p>
+<p><strong>Status:</strong> 404 - Not Found</p>
+
+<div class="timestamp">Mon Jul 28 18:00:56 IST 2025</div>
+
+<a href="/home" class="btn">🔙 Go to Home</a>
+
+</body>
+</html>
